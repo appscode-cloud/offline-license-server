@@ -51,7 +51,7 @@ func NewKubeDBSalesQAMailer(info *KubeDBSalesQAInfo) mailer.Mailer {
 				b.WriteString(line)
 				b.WriteString("\n")
 				if n.Note != "" {
-					b.WriteString(fmt.Sprintf("  - Note: %s\n", n.Note))
+					fmt.Fprintf(&b, "  - Note: %s\n", n.Note)
 				}
 			}
 			notesMarkdown = strings.TrimSpace(b.String())
