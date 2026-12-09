@@ -101,6 +101,7 @@ var productAliases = map[string]string{
 	"voyager-enterprise":       "voyager-enterprise",
 	"trustconsole-enterprise":  "trustconsole-enterprise",
 	"kubepatch-enterprise":     "kubepatch-enterprise",
+	"akp-plus-enterprise":      "akp-plus-enterprise",
 	"console-enterprise":       "platform-enterprise",
 	"panopticon-enterprise":    "platform-enterprise",
 	"platform":                 "platform-enterprise",
@@ -169,6 +170,14 @@ var SupportedProducts = map[string]PlanInfo{
 		TierName:     "enterprise",
 		Features:     []string{"b3", "scanner", "kubepatch-enterprise", "panopticon-enterprise", "kubedb-monitoring-agent"},
 		MailingLists: []string{MailingList_Panopticon},
+	},
+	// AKP with both consoles: b3 serves the Trust Console and the patch console from one license.
+	"akp-plus-enterprise": {
+		DisplayName:  "AKP Plus",
+		ProductLine:  "akp-plus",
+		TierName:     "enterprise",
+		Features:     []string{"b3", "scanner", "trustconsole-enterprise", "kubepatch-enterprise", "kubedb-ext-stash", "panopticon-enterprise", "kubedb-monitoring-agent"},
+		MailingLists: []string{MailingList_Platform, MailingList_Stash, MailingList_Panopticon},
 	},
 	"platform-enterprise": {
 		DisplayName:  "ACE",
