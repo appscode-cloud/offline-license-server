@@ -73,6 +73,12 @@
                       <option value="voyager-enterprise" {{ if eq .Product "voyager-enterprise" }}selected{{ end }}>
                         Voyager
                       </option>
+                      <option value="config-syncer-enterprise" {{ if eq .Product "config-syncer-enterprise" }}selected{{ end }}>
+                        Config Syncer (Kubed)
+                      </option>
+                      <option value="platform-enterprise" {{ if eq .Product "platform-enterprise" }}selected{{ end }}>
+                        AKP
+                      </option>
                       <option value="trustconsole-enterprise" {{ if eq .Product "trustconsole-enterprise" }}selected{{ end }}>
                         TrustConsole
                       </option>
@@ -81,12 +87,6 @@
                       </option>
                       <option value="akp-plus-enterprise" {{ if eq .Product "akp-plus-enterprise" }}selected{{ end }}>
                         AKP Plus
-                      </option>
-                      <option value="config-syncer-enterprise" {{ if eq .Product "config-syncer-enterprise" }}selected{{ end }}>
-                        Config Syncer (Kubed)
-                      </option>
-                      <option value="platform-enterprise" {{ if eq .Product "platform-enterprise" }}selected{{ end }}>
-                        ACE Platform
                       </option>
                       <option value="postgres-enterprise" {{ if eq .Product "postgres-enterprise" }}selected{{ end }}>
                         Postgres Enterprise by AppsCode
